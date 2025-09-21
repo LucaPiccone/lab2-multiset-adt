@@ -28,10 +28,7 @@ right-clicking the tab above with this file's name on it, to allow you to look a
 the python code as you write your corresponding Java code.
 
 """
-from __future__ import annotations
 
-import random
-import time
 
 
 class MultiSet:
